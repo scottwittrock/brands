@@ -129,6 +129,14 @@
       "background": "any"
     },
     {
+      "file": "awake-bear.png",
+      "name": "Awake Bear",
+      "kind": "illustration",
+      "description": "Bright-eyed bear sitting up and waving. Awake time and wake windows, and saying hello.",
+      "background": "any",
+      "style": "textured-terracotta"
+    },
+    {
       "file": "bath-bear.png",
       "name": "Bath Bear",
       "kind": "illustration",
@@ -472,6 +480,14 @@
       "cluster": "hug"
     },
     {
+      "file": "inbox-bear.png",
+      "name": "Inbox Bear",
+      "kind": "illustration",
+      "description": "Bear sorting envelopes into a tidy pile. Email and the inbox.",
+      "background": "any",
+      "style": "textured-terracotta"
+    },
+    {
       "file": "insights-bear.png",
       "name": "Insights Bear",
       "kind": "illustration",
@@ -550,9 +566,9 @@
       "file": "medicine-bear.png",
       "name": "Medicine Bear",
       "kind": "illustration",
-      "description": "Bear with a dropper. Medicine doses. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Calm bear with a medicine dropper. Medicine doses.",
       "background": "any",
-      "style": "legacy-glossy",
+      "style": "textured-terracotta",
       "cluster": "medicine"
     },
     {
@@ -627,6 +643,14 @@
       "description": "Bear writing notes with a pencil. Notes and journaling. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
       "background": "any",
       "style": "legacy-glossy"
+    },
+    {
+      "file": "notifications-bear.png",
+      "name": "Notifications Bear",
+      "kind": "illustration",
+      "description": "Bear holding a small bell. Notifications and reminders.",
+      "background": "any",
+      "style": "textured-terracotta"
     },
     {
       "file": "nursing-bear.png",
@@ -705,6 +729,14 @@
       "kind": "activity-icon",
       "description": "Activity icon for Cleo Routine step lists.",
       "background": "any"
+    },
+    {
+      "file": "photo-bear.png",
+      "name": "Photo Bear",
+      "kind": "illustration",
+      "description": "Bear holding up a small camera. Photos.",
+      "background": "any",
+      "style": "textured-terracotta"
     },
     {
       "file": "plan-bear.png",
@@ -795,6 +827,14 @@
       "background": "any"
     },
     {
+      "file": "printable-bear.png",
+      "name": "Printable Bear",
+      "kind": "illustration",
+      "description": "Bear circling an answer on a printed tracking sheet. Printables and paper logs.",
+      "background": "any",
+      "style": "textured-terracotta"
+    },
+    {
       "file": "pumping-bear.png",
       "name": "Pumping Bear",
       "kind": "illustration",
@@ -825,6 +865,14 @@
       "background": "any",
       "cluster": "afterschool",
       "sameArtAs": "backpack.png"
+    },
+    {
+      "file": "reading-bear.png",
+      "name": "Reading Bear",
+      "kind": "illustration",
+      "description": "Bear reading an unrolled scroll. Release notes and what's new.",
+      "background": "any",
+      "style": "textured-terracotta"
     },
     {
       "file": "routine-bear.png",
@@ -940,6 +988,14 @@
       "background": "any"
     },
     {
+      "file": "speech-bear.png",
+      "name": "Speech Bear",
+      "kind": "illustration",
+      "description": "Bear talking, with a speech bubble of ticked items. Texting and chatting with Cleo.",
+      "background": "any",
+      "style": "textured-terracotta"
+    },
+    {
       "file": "summary-bear.png",
       "name": "Summary Bear",
       "kind": "illustration",
@@ -967,6 +1023,14 @@
       "name": "Teddy Bear",
       "kind": "illustration",
       "description": "A plain seated teddy bear. Generic toy/teddy object.",
+      "background": "any",
+      "style": "textured-terracotta"
+    },
+    {
+      "file": "temperature-bear.png",
+      "name": "Temperature Bear",
+      "kind": "illustration",
+      "description": "Calm bear checking a thermometer. Temperature readings.",
       "background": "any",
       "style": "textured-terracotta"
     },
@@ -1006,6 +1070,14 @@
       "name": "Trip Bear",
       "kind": "illustration",
       "description": "Bear with binoculars. Trips and outings.",
+      "background": "any",
+      "style": "textured-terracotta"
+    },
+    {
+      "file": "tummy-time-bear.png",
+      "name": "Tummy Time Bear",
+      "kind": "illustration",
+      "description": "Bear on its tummy on a play mat, head up. Tummy time.",
       "background": "any",
       "style": "textured-terracotta"
     },
