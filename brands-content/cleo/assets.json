@@ -180,9 +180,9 @@
       "file": "bottle-bear.png",
       "name": "Bottle Bear",
       "kind": "illustration",
-      "description": "Bear holding a bottle. Bottle feeds. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Bear holding a bottle. Bottle feeds.",
       "background": "any",
-      "style": "legacy-glossy",
+      "style": "textured-terracotta",
       "cluster": "bottle"
     },
     {
@@ -276,9 +276,9 @@
       "file": "celebration-bear.png",
       "name": "Celebration Bear",
       "kind": "illustration",
-      "description": "Bear cheering with confetti. Milestones and streaks. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Bear cheering with confetti. Milestones and streaks.",
       "background": "any",
-      "style": "legacy-glossy",
+      "style": "textured-terracotta",
       "cluster": "celebrate"
     },
     {
@@ -360,9 +360,9 @@
       "file": "empty-state-bear.png",
       "name": "Empty State Bear",
       "kind": "illustration",
-      "description": "Puzzled bear with a question mark. Empty states. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Puzzled bear with a question mark. Empty states.",
       "background": "any",
-      "style": "legacy-glossy"
+      "style": "textured-terracotta"
     },
     {
       "file": "evening-routine.png",
@@ -421,9 +421,9 @@
       "file": "growth-bear.png",
       "name": "Growth Bear",
       "kind": "illustration",
-      "description": "Bear beside a rising bar chart. Growth tracking. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Bear standing on a baby scale. Growth tracking.",
       "background": "any",
-      "style": "legacy-glossy",
+      "style": "textured-terracotta",
       "cluster": "growth"
     },
     {
@@ -535,9 +535,9 @@
       "file": "loading-sleepy-bear.png",
       "name": "Loading Sleepy Bear",
       "kind": "illustration",
-      "description": "Sleeping bear with zzz. Loading states. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Sleeping bear with zzz. Loading states.",
       "background": "any",
-      "style": "legacy-glossy"
+      "style": "textured-terracotta"
     },
     {
       "file": "lunch.png",
@@ -624,9 +624,9 @@
       "file": "nap-bear.png",
       "name": "Nap Bear",
       "kind": "illustration",
-      "description": "Bear curled up asleep. Naps and sleep. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Bear curled up asleep. Naps and sleep.",
       "background": "any",
-      "style": "legacy-glossy"
+      "style": "textured-terracotta"
     },
     {
       "file": "night-bear.png",
@@ -640,9 +640,9 @@
       "file": "notes-bear.png",
       "name": "Notes Bear",
       "kind": "illustration",
-      "description": "Bear writing notes with a pencil. Notes and journaling. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Bear writing notes with a pencil. Notes and journaling.",
       "background": "any",
-      "style": "legacy-glossy"
+      "style": "textured-terracotta"
     },
     {
       "file": "notifications-bear.png",
@@ -704,9 +704,9 @@
       "file": "pee-bear.png",
       "name": "Pee Bear",
       "kind": "illustration",
-      "description": "Bear in a wet diaper. Pee diaper changes. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Bear in a wet diaper. Pee diaper changes.",
       "background": "any",
-      "style": "legacy-glossy",
+      "style": "textured-terracotta",
       "cluster": "potty-pee"
     },
     {
@@ -771,9 +771,9 @@
       "file": "poop-bear.png",
       "name": "Poop Bear",
       "kind": "illustration",
-      "description": "Bear straining in a diaper. Poop diaper changes. LEGACY glossy-pink style \u2014 pending redraw in the textured terracotta style.",
+      "description": "Bear straining in a diaper. Poop diaper changes.",
       "background": "any",
-      "style": "legacy-glossy",
+      "style": "textured-terracotta",
       "cluster": "potty-poop"
     },
     {
